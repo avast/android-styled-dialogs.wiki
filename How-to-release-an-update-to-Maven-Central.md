@@ -5,7 +5,7 @@
 * I have already added most of the required configurations to the project, but you need some setup on your machine. Particularly:
  * latest Java, Git, Android SDK
  * [GPG](http://www.gnupg.org/) installed, public key distributed though their servers and path to the key and credentials in ~/.gradle/gradle.properties
-  * add these properties: `signing.keyId`(short code visible for example in GPG Keychain Access on Mac), signing.password`(password to GPG private key), signing.secretKeyRingFile`(path to GPG file secring.gpg), `nexusUsername`(username to Sonatype), `nexusPassword`(password to Sonatype)
+  * add these properties: `signing.keyId`(short code visible for example in GPG Keychain Access on Mac), `signing.password`(password to GPG private key), `signing.secretKeyRingFile`(path to GPG file secring.gpg), `nexusUsername`(username to Sonatype), `nexusPassword`(password to Sonatype)
  * Sonatype account and permissions to the project in [Sonatype](https://issues.sonatype.org/browse/OSSRH).
 
 ### Release an update
