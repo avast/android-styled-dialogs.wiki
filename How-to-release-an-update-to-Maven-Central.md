@@ -16,3 +16,4 @@
 * add [this repo](https://oss.sonatype.org/content/groups/staging/) manually to some project and test the new version of the library
 * when everything is fine, let's do the final push. Go to [Staging repositories](https://oss.sonatype.org/index.html#stagingRepositories) and click Release
   * artefacts will be in Maven Central in about 2 hours
+* Create release in GitHub Releases, it will create proper tag in git
