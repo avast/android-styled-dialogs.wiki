@@ -3,4 +3,8 @@
 * login to Bintray, go to repository (ask @destil for permissions)
 * add new version, upload the ZIP file, check 'Explode this archive'
 * click Publish and it will be in jcenter immediately!
-* test it out, create tag on github, change documentation, tweet about it
+* test it out with some production app
+* create tag on github and write changelog
+* update global changelog
+* change documentation regarding new API changes
+* tweet about it, write to G+
