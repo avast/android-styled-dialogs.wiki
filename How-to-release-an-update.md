@@ -1,4 +1,4 @@
-* change SNAPSHOT version to stable, push it
+* change SNAPSHOT version to stable
 * run `./gradlew clean build generateRelease`
 * gradle will output path of the zip file
 * login to Bintray, go to repository (ask @destil for permissions)
@@ -6,7 +6,8 @@
 * click Publish and it will be in jcenter immediately!
 * test it out with some production app
 * release demo app to Google Play, account Avast Labs
-* create GitHub relase - creates tag and write changelog
+* Push it to git
+* create GitHub release - creates tag and write changelog
 * push new commit where you change version to SNAPSHOT
 * change documentation regarding new API changes
 * tweet about it, write to G+
