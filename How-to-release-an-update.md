@@ -1,4 +1,4 @@
-* change SNAPSHOT version to stable
+* change SNAPSHOT version to stable, commit it
 * run `./gradlew clean build generateRelease`
 * gradle will output path of the zip file
 * login to Bintray, go to repository (ask @destil for permissions)
