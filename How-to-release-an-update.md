@@ -8,6 +8,6 @@
 * release demo app to Google Play, account Avast Labs
 * Push it to git
 * create GitHub release - creates tag and write changelog
-* push new commit where you change version to SNAPSHOT
+* push new commit where you change version to SNAPSHOT and increase versionCode
 * change documentation regarding new API changes
 * tweet about it, write to G+
